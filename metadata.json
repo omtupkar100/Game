@@ -1,0 +1,6 @@
+{
+  "name": "Strike Zone",
+  "description": "3D third-person battle royale island shooter designed for mobile touch and desktop play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
